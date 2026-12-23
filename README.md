@@ -1,4 +1,4 @@
-# kodbox public-share SSRF with response disclosure
+# CVE-2026-138431 — kodbox public-share SSRF with response disclosure
 
 [简体中文](README.zh-CN.md) · [Local reproduction](POC.md)
 
@@ -12,6 +12,13 @@ The same URL path is reportedly accepted by `fileOut` / `fileOutBy` and can prod
 
 | Item | Detail |
 | --- | --- |
+| CVE | [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) |
+| Published | 2026-11-30 |
+| CNA | VulDB |
+| Reporter (CNA record) | Huaike (VulDB User) |
+| CVSS 3.1 | **5.3 Medium** |
+| CVSS 4.0 | **6.9 Medium** |
+| Official data | [CNA JSON record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138431.json) |
 | Product | [kalcaddle/kodbox](https://github.com/kalcaddle/kodbox) |
 | Observed runtime version | Official Docker image `kodcloud/kodbox:1.68.10`, according to the supplied report |
 | Source version checked | Upstream `1.70.03` release commit [`d5b517b`](https://github.com/kalcaddle/kodbox/commit/d5b517b) |

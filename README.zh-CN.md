@@ -1,4 +1,4 @@
-# kodbox 公开分享接口的 SSRF 与响应内容泄露
+# CVE-2026-138431 — kodbox 公开分享接口的 SSRF 与响应内容泄露
 
 [English](README.md) · [本地复现步骤](POC.md)
 
@@ -12,6 +12,13 @@
 
 | 项目 | 内容 |
 | --- | --- |
+| CVE | [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) |
+| 公开日期 | 2026-11-30 |
+| CNA | VulDB |
+| 发现者（CNA 记录） | Huaike (VulDB User) |
+| CVSS 3.1 | **5.3 Medium** |
+| CVSS 4.0 | **6.9 Medium** |
+| 官方数据 | [CNA JSON 记录](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138431.json) |
 | 产品 | [kalcaddle/kodbox](https://github.com/kalcaddle/kodbox) |
 | 报告中的运行复现版本 | 官方 Docker 镜像 `kodcloud/kodbox:1.68.10` |
 | 已核对源码版本 | 上游 `1.70.03` 发布提交 [`d5b517b`](https://github.com/kalcaddle/kodbox/commit/d5b517b) |
